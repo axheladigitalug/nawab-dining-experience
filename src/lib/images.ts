@@ -1,93 +1,147 @@
-import veg from "@/assets/veg.jpg";
+import chickenLollipops from "@/assets/food/chicken-lollipops.jpg";
+import cocktailSunrise from "@/assets/food/cocktail-sunrise.jpg";
+import filletFries from "@/assets/food/fillet-fries.jpg";
+import icedLatte from "@/assets/food/iced-latte.jpg";
+import platterOverhead from "@/assets/food/platter-overhead.jpg";
+import skewers from "@/assets/food/skewers.jpg";
+import steakFries from "@/assets/food/steak-fries.jpg";
+import steakVeg from "@/assets/food/steak-veg.jpg";
+import vegMedley from "@/assets/food/veg-medley.jpg";
 
-import counter from "@/assets/bistro/counter.webp";
-import terraceSeating from "@/assets/bistro/terrace-seating.webp";
+import barNew from "@/assets/bistro/bar-new.jpg";
+import conferenceRoom from "@/assets/bistro/conference-room.jpg";
+import restaurantCounter from "@/assets/bistro/restaurant-counter.jpg";
+import restaurantDining from "@/assets/bistro/restaurant-dining.jpg";
+import restaurantEntrance from "@/assets/bistro/restaurant-entrance.jpg";
+import rooftopTerrace from "@/assets/bistro/rooftop-terrace.jpg";
+import signatureLoungeDoor from "@/assets/bistro/signature-lounge-door.jpg";
+import signpostClose from "@/assets/bistro/signpost-close.jpg";
+import signpostSkyline from "@/assets/bistro/signpost-skyline.jpg";
+import teamIndoor from "@/assets/bistro/team-indoor.jpg";
+import teamMenusIndoor from "@/assets/bistro/team-menus-indoor.jpg";
+import teamTerrace1 from "@/assets/bistro/team-terrace-1.jpg";
+import teamTerrace2 from "@/assets/bistro/team-terrace-2.jpg";
+import teamTerrace3 from "@/assets/bistro/team-terrace-3.jpg";
+import teamTerrace4 from "@/assets/bistro/team-terrace-4.jpg";
+import teamTerrace5 from "@/assets/bistro/team-terrace-5.jpg";
+
 import menuStarters from "@/assets/bistro/menu-starters.webp";
-import terraceBar from "@/assets/bistro/terrace-bar.webp";
-import terraceView from "@/assets/bistro/terrace-view.webp";
-import entranceColumns from "@/assets/bistro/entrance-columns.webp";
-import spread from "@/assets/bistro/spread.webp";
-import terraceAwning from "@/assets/bistro/terrace-awning.webp";
-import dining from "@/assets/bistro/dining.webp";
-import entrance from "@/assets/bistro/entrance.webp";
 import pizza from "@/assets/bistro/pizza.webp";
-import terraceLong from "@/assets/bistro/terrace-long.webp";
-import platter from "@/assets/bistro/platter.webp";
-import drink from "@/assets/bistro/drink.webp";
-import tikka from "@/assets/bistro/tikka.webp";
-import banquet from "@/assets/bistro/banquet.webp";
-import chicken from "@/assets/bistro/chicken.webp";
-import skyline from "@/assets/bistro/skyline.webp";
 import menuMains from "@/assets/bistro/menu-mains.webp";
-import grill from "@/assets/bistro/grill.webp";
 
 import lawn from "@/assets/gardens/lawn.webp";
-import bowls from "@/assets/gardens/bowls.webp";
-import diningRoom from "@/assets/gardens/dining-room.webp";
-import lawnSet from "@/assets/gardens/lawn-set.webp";
 import evening from "@/assets/gardens/evening.webp";
 import weddingCouple from "@/assets/gardens/wedding-couple.jpg";
 import guests from "@/assets/gardens/guests.webp";
-import deck from "@/assets/gardens/deck.webp";
-import meatballs from "@/assets/gardens/meatballs.webp";
-import plates from "@/assets/gardens/plates.webp";
-import naan from "@/assets/gardens/naan.webp";
+import diningRoomNew from "@/assets/gardens/dining-hall-3.jpg";
+import gardensBarNew from "@/assets/gardens/bar-new.jpg";
+import gardensConference1 from "@/assets/gardens/conference-banquet-1.jpg";
+import gardensConference2 from "@/assets/gardens/conference-banquet-2.jpg";
+import gardensDiningBooths from "@/assets/gardens/dining-booths.jpg";
+import gardensDiningEvening from "@/assets/gardens/dining-evening.jpg";
+import gardensDiningHall1 from "@/assets/gardens/dining-hall-1.jpg";
+import gardensDiningHall2 from "@/assets/gardens/dining-hall-2.jpg";
+import gardensTableSofa from "@/assets/gardens/dining-table-sofa.jpg";
+import gardensTableSetting from "@/assets/gardens/table-setting.jpg";
+import gardensTeamDrinks from "@/assets/gardens/team-drinks-menu.jpg";
+
+export const FOOD_IMG = {
+  chickenLollipops,
+  cocktailSunrise,
+  filletFries,
+  icedLatte,
+  platterOverhead,
+  skewers,
+  steakFries,
+  steakVeg,
+  vegMedley,
+};
 
 export const BISTRO_IMG = {
-  counter,
-  terraceSeating,
+  counter: restaurantCounter,
+  terraceSeating: rooftopTerrace,
   menuStarters,
-  terraceBar,
-  terraceView,
-  entranceColumns,
-  spread,
-  terraceAwning,
-  dining,
-  entrance,
+  terraceBar: barNew,
+  terraceView: rooftopTerrace,
+  entranceColumns: signatureLoungeDoor,
+  spread: platterOverhead,
+  terraceAwning: rooftopTerrace,
+  dining: restaurantDining,
+  entrance: restaurantEntrance,
   pizza,
-  terraceLong,
-  platter,
-  drink,
-  tikka,
-  banquet,
-  chicken,
-  skyline,
+  terraceLong: rooftopTerrace,
+  platter: filletFries,
+  drink: cocktailSunrise,
+  tikka: skewers,
+  banquet: conferenceRoom,
+  chicken: chickenLollipops,
+  skyline: signpostSkyline,
   menuMains,
-  grill,
+  grill: steakFries,
+  barNew,
+  conferenceRoom,
+  restaurantCounter,
+  restaurantDining,
+  restaurantEntrance,
+  rooftopTerrace,
+  signatureLoungeDoor,
+  signpostClose,
+  signpostSkyline,
+  teamIndoor,
+  teamMenusIndoor,
+  teamTerrace1,
+  teamTerrace2,
+  teamTerrace3,
+  teamTerrace4,
+  teamTerrace5,
 };
 
 export const GARDENS_IMG = {
   lawn,
-  bowls,
-  diningRoom,
-  lawnSet,
+  bowls: platterOverhead,
+  diningRoom: diningRoomNew,
+  lawnSet: gardensConference1,
   evening,
   weddingCouple,
   guests,
-  deck,
-  meatballs,
-  plates,
-  naan,
+  deck: gardensBarNew,
+  meatballs: chickenLollipops,
+  plates: steakVeg,
+  naan: skewers,
+  barNew: gardensBarNew,
+  conference1: gardensConference1,
+  conference2: gardensConference2,
+  diningBooths: gardensDiningBooths,
+  diningEvening: gardensDiningEvening,
+  diningHall1: gardensDiningHall1,
+  diningHall2: gardensDiningHall2,
+  diningHall3: diningRoomNew,
+  tableSofa: gardensTableSofa,
+  tableSetting: gardensTableSetting,
+  teamDrinks: gardensTeamDrinks,
 };
 
 /** Shared slots used across the marketing pages. */
 export const IMG = {
-  heroFood: spread,
-  rooftop: terraceView,
+  heroFood: platterOverhead,
+  rooftop: rooftopTerrace,
   garden: lawn,
-  indian: naan,
-  interior: dining,
-  bar: terraceBar,
-  privateRoom: banquet,
+  indian: steakVeg,
+  interior: restaurantDining,
+  bar: barNew,
+  privateRoom: conferenceRoom,
   wedding: evening,
   weddingCouple,
-  curry: bowls,
-  veg,
-  naan,
-  celebration: lawnSet,
-  entrance,
-  drink,
-  tikka,
-  deck,
-  diningRoom,
+  curry: chickenLollipops,
+  veg: vegMedley,
+  naan: skewers,
+  celebration: gardensConference1,
+  entrance: restaurantEntrance,
+  drink: cocktailSunrise,
+  icedLatte,
+  tikka: skewers,
+  steakFries,
+  filletFries,
+  deck: gardensBarNew,
+  diningRoom: diningRoomNew,
 };

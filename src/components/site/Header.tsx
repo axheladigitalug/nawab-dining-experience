@@ -12,7 +12,11 @@ import { cn } from "@/lib/utils";
 export function Logo({ light }: { light?: boolean }) {
   return (
     <Link to="/" className="inline-flex shrink-0 items-center" aria-label="Nawab home">
-      <img src={light ? logoOnDark : logoOnLight} alt="" className="h-12 w-auto sm:h-14" />
+      <img
+        src={light ? logoOnDark : logoOnLight}
+        alt="Nawab's"
+        className={cn("h-10 w-auto sm:h-12 transition-[filter]", light && "brightness-0 invert")}
+      />
     </Link>
   );
 }
@@ -250,11 +254,11 @@ export function Header() {
       <div className="container-x flex items-center justify-between gap-6">
         <Logo light={light} />
 
-        <nav className="hidden items-center gap-7 xl:flex" aria-label="Main">
+        <nav className="hidden items-center gap-4 2xl:gap-6 xl:flex" aria-label="Main">
           {NAV.map((item) => {
             const childActive = item.children?.some((c) => c.to && pathname === c.to) ?? false;
             const triggerClass = cn(
-              "link-underline flex items-center gap-1 py-2 text-[0.72rem] uppercase tracking-[0.18em] transition-colors data-[status=active]:text-primary",
+              "link-underline flex items-center gap-1 whitespace-nowrap py-2 text-[0.68rem] uppercase tracking-[0.14em] transition-colors data-[status=active]:text-primary 2xl:text-[0.72rem] 2xl:tracking-[0.16em]",
               light ? "text-on-ink" : "text-ink",
               !item.to && childActive && "text-primary",
             );

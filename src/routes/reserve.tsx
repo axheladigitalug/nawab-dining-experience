@@ -3,15 +3,15 @@ import { Phone, Info } from "lucide-react";
 import { EnquiryForm } from "@/components/site/EnquiryForm";
 import { Reveal, SectionLabel } from "@/components/site/motion";
 import { IMG } from "@/lib/images";
-import { BISTRO, GARDENS } from "@/lib/site";
+import { BISTRO, CURRY_HOUSE, GARDENS_BRANCHES } from "@/lib/site";
 
 export const Route = createFileRoute("/reserve")({
   head: () => ({
     meta: [
       { title: "Reserve a Table — Nawab Asian Bistro & Nawab Gardens" },
-      { name: "description", content: "Request a table at Nawab Asian Bistro (Acacia Mall) or Nawab Gardens (Bugolobi). Our team will contact you to confirm." },
+      { name: "description", content: "Request a table at Nawab Asian Bistro (Acacia Mall) or Nawab Gardens (Bugolobi, Kyanja, Munyonyo). Our team will contact you to confirm." },
       { property: "og:title", content: "Reserve a Table at Nawab" },
-      { property: "og:description", content: "Send a reservation request to either Nawab venue in Kampala." },
+      { property: "og:description", content: "Send a reservation request to any Nawab venue in Kampala." },
     ],
   }),
   component: Reserve,
@@ -26,10 +26,14 @@ function Reserve() {
         <div className="relative flex h-full flex-col justify-end p-8 pt-40 md:p-16">
           <SectionLabel className="text-primary-glow">Reservations</SectionLabel>
           <h1 className="display mt-6 text-5xl md:text-7xl">Your Table Is Waiting.</h1>
-          <div className="mt-10 space-y-4 text-sm text-on-ink/85">
+          <div className="mt-10 space-y-3 text-sm text-on-ink/85">
             <a href={`tel:${BISTRO.tel}`} className="flex gap-3 hover:text-primary-glow"><Phone className="h-5 w-5 text-primary-glow" />Asian Bistro: {BISTRO.phone}</a>
-            <a href={`tel:${GARDENS.tel}`} className="flex gap-3 hover:text-primary-glow"><Phone className="h-5 w-5 text-primary-glow" />Nawab Gardens: {GARDENS.phone}</a>
-            <a href={`tel:${GARDENS.tel2}`} className="flex gap-3 hover:text-primary-glow"><Phone className="h-5 w-5 text-primary-glow" />Nawab Gardens: {GARDENS.phone2}</a>
+            {GARDENS_BRANCHES.map((b) => (
+              <a key={b.id} href={`tel:${b.mtnTel}`} className="flex gap-3 hover:text-primary-glow">
+                <Phone className="h-5 w-5 text-primary-glow" />Gardens ({b.short}): {b.mtn} / {b.airtel}
+              </a>
+            ))}
+            <a href={`tel:${CURRY_HOUSE.mtnTel}`} className="flex gap-3 hover:text-primary-glow"><Phone className="h-5 w-5 text-primary-glow" />Curry House (Acacia Mall): {CURRY_HOUSE.mtn} / {CURRY_HOUSE.airtel}</a>
           </div>
         </div>
       </div>

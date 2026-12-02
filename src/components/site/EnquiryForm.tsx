@@ -120,7 +120,10 @@ export function EnquiryForm({
         <select id={id} name={f} defaultValue={defaultVenue ?? ""} className={cn(fieldCls, "cursor-pointer")}>
           <option value="" className="text-ink">Select a venue</option>
           <option className="text-ink">Nawab Asian Bistro</option>
-          <option className="text-ink">Nawab Gardens</option>
+          <option className="text-ink">Nawab Gardens — Bugolobi</option>
+          <option className="text-ink">Nawab Gardens — Kyanja</option>
+          <option className="text-ink">Nawab Gardens — Munyonyo</option>
+          <option className="text-ink">Nawab Curry House</option>
           {kind !== "reservation" && <option className="text-ink">Not sure yet</option>}
         </select>
       );

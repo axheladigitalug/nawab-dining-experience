@@ -24,8 +24,8 @@ function Bistro() {
     <>
       <PageHero
         tall
-        image={IMG.entrance}
-        alt="The entrance to Nawab Asian Bistro"
+        image={BISTRO_IMG.signpostSkyline}
+        alt="Nawab's Asian Bistro rooftop sign overlooking the Kampala skyline"
         eyebrow="Nawab Asian Bistro · Kololo"
         title={<>An Elevated <em className="text-primary-glow">Asian</em> Dining Experience.</>}
         text="Discover a world of Pan-Asian flavours at Nawab Asian Bistro, located on the second floor of Acacia Mall in Kololo."
@@ -93,26 +93,22 @@ function Bistro() {
       <PhotoGrid
         label="The Bistro"
         images={[
-          { src: BISTRO_IMG.entrance, alt: "Nawab Asian Bistro entrance" },
-          { src: BISTRO_IMG.dining, alt: "The dining floor at Nawab Asian Bistro" },
-          { src: BISTRO_IMG.counter, alt: "The Nawab service counter" },
-          { src: BISTRO_IMG.terraceBar, alt: "Bar and rooftop terrace seating" },
-          { src: BISTRO_IMG.terraceView, alt: "View from the rooftop terrace" },
-          { src: BISTRO_IMG.terraceAwning, alt: "Shaded tables on the terrace" },
-          { src: BISTRO_IMG.terraceLong, alt: "The long rooftop terrace" },
-          { src: BISTRO_IMG.terraceSeating, alt: "Terrace seating at the Bistro" },
-          { src: BISTRO_IMG.banquet, alt: "Tables set for a function" },
-          { src: BISTRO_IMG.skyline, alt: "The Kampala skyline from the terrace" },
-          { src: BISTRO_IMG.spread, alt: "A spread of dishes" },
-          { src: BISTRO_IMG.tikka, alt: "Chicken tikka" },
-          { src: BISTRO_IMG.platter, alt: "A plated meal with fries" },
-          { src: BISTRO_IMG.grill, alt: "Grilled meat and fries" },
-          { src: BISTRO_IMG.pizza, alt: "A pizza from the kitchen" },
-          { src: BISTRO_IMG.chicken, alt: "Chicken and fries" },
-          { src: BISTRO_IMG.drink, alt: "A cold drink on the terrace" },
-          { src: BISTRO_IMG.menuStarters, alt: "Non-veg starters on the menu" },
-          { src: BISTRO_IMG.menuMains, alt: "Indian non-veg mains on the menu" },
-          { src: BISTRO_IMG.entranceColumns, alt: "The Asian Bistro doorway" },
+          { src: BISTRO_IMG.signpostSkyline, alt: "Nawab's Asian Bistro rooftop sign overlooking Kampala" },
+          { src: BISTRO_IMG.signpostClose, alt: "Nawab's Asian Bistro Restaurant & Lounge signage" },
+          { src: BISTRO_IMG.restaurantCounter, alt: "Main dining room and service counter at Nawab Asian Bistro" },
+          { src: BISTRO_IMG.restaurantDining, alt: "Spacious indoor dining floor at Nawab Asian Bistro" },
+          { src: BISTRO_IMG.restaurantEntrance, alt: "Service counter and entrance at Acacia Mall" },
+          { src: BISTRO_IMG.barNew, alt: "The bar counter and illuminated bottle display" },
+          { src: BISTRO_IMG.rooftopTerrace, alt: "Outdoor rooftop terrace seating with skyline views" },
+          { src: BISTRO_IMG.conferenceRoom, alt: "Conference and party room set for a private function" },
+          { src: BISTRO_IMG.signatureLoungeDoor, alt: "Nawab Signature Lounge glass entrance" },
+          { src: BISTRO_IMG.teamIndoor, alt: "Nawab Asian Bistro hospitality team inside the restaurant" },
+          { src: BISTRO_IMG.teamMenusIndoor, alt: "Bistro team welcoming guests with menus" },
+          { src: BISTRO_IMG.teamTerrace1, alt: "Bistro team on the rooftop terrace" },
+          { src: BISTRO_IMG.teamTerrace2, alt: "Hospitality team ready on the outdoor terrace" },
+          { src: BISTRO_IMG.teamTerrace3, alt: "Terrace service team with Nawab's menus" },
+          { src: BISTRO_IMG.teamTerrace4, alt: "Server welcoming guests on the rooftop terrace" },
+          { src: BISTRO_IMG.teamTerrace5, alt: "Host with menu on the Acacia Mall rooftop terrace" },
         ]}
       />
 

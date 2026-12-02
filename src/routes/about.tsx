@@ -39,7 +39,7 @@ function About() {
           <div className="mt-14 grid gap-8 md:grid-cols-2">
             {[
               { to: "/asian-bistro", t: "Nawab Asian Bistro", s: "Pan-Asian · Acacia Mall, Kololo", img: IMG.rooftop },
-              { to: "/nawab-gardens", t: "Nawab Gardens", s: "Indian · 27 Bandali Rise, Bugolobi", img: IMG.garden },
+              { to: "/nawab-gardens", t: "Nawab Gardens", s: "Indian · Bugolobi, Kyanja & Munyonyo", img: IMG.garden },
             ].map((v, i) => (
               <Reveal key={v.to} delay={i * 0.1}>
                 <Link to={v.to} className="group block">

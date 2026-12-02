@@ -14,7 +14,10 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AsianBistroRouteImport } from './routes/asian-bistro'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CurryHouseRouteImport } from './routes/curry-house'
 import { Route as FaqsRouteImport } from './routes/faqs'
+import { Route as MenusRouteImport } from './routes/menus'
+import { Route as NawabExpressRouteImport } from './routes/nawab-express'
 import { Route as NawabGardensRouteImport } from './routes/nawab-gardens'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReserveRouteImport } from './routes/reserve'
@@ -48,9 +51,24 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CurryHouseRoute = CurryHouseRouteImport.update({
+  id: '/curry-house',
+  path: '/curry-house',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FaqsRoute = FaqsRouteImport.update({
   id: '/faqs',
   path: '/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MenusRoute = MenusRouteImport.update({
+  id: '/menus',
+  path: '/menus',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NawabExpressRoute = NawabExpressRouteImport.update({
+  id: '/nawab-express',
+  path: '/nawab-express',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NawabGardensRoute = NawabGardensRouteImport.update({
@@ -95,7 +113,10 @@ export interface FileRoutesByFullPath {
   '/admin': typeof AdminRoute
   '/asian-bistro': typeof AsianBistroRoute
   '/contact': typeof ContactRoute
+  '/curry-house': typeof CurryHouseRoute
   '/faqs': typeof FaqsRoute
+  '/menus': typeof MenusRoute
+  '/nawab-express': typeof NawabExpressRoute
   '/nawab-gardens': typeof NawabGardensRoute
   '/privacy': typeof PrivacyRoute
   '/reserve': typeof ReserveRoute
@@ -110,7 +131,10 @@ export interface FileRoutesByTo {
   '/admin': typeof AdminRoute
   '/asian-bistro': typeof AsianBistroRoute
   '/contact': typeof ContactRoute
+  '/curry-house': typeof CurryHouseRoute
   '/faqs': typeof FaqsRoute
+  '/menus': typeof MenusRoute
+  '/nawab-express': typeof NawabExpressRoute
   '/nawab-gardens': typeof NawabGardensRoute
   '/privacy': typeof PrivacyRoute
   '/reserve': typeof ReserveRoute
@@ -126,7 +150,10 @@ export interface FileRoutesById {
   '/admin': typeof AdminRoute
   '/asian-bistro': typeof AsianBistroRoute
   '/contact': typeof ContactRoute
+  '/curry-house': typeof CurryHouseRoute
   '/faqs': typeof FaqsRoute
+  '/menus': typeof MenusRoute
+  '/nawab-express': typeof NawabExpressRoute
   '/nawab-gardens': typeof NawabGardensRoute
   '/privacy': typeof PrivacyRoute
   '/reserve': typeof ReserveRoute
@@ -143,7 +170,10 @@ export interface FileRouteTypes {
     | '/admin'
     | '/asian-bistro'
     | '/contact'
+    | '/curry-house'
     | '/faqs'
+    | '/menus'
+    | '/nawab-express'
     | '/nawab-gardens'
     | '/privacy'
     | '/reserve'
@@ -158,7 +188,10 @@ export interface FileRouteTypes {
     | '/admin'
     | '/asian-bistro'
     | '/contact'
+    | '/curry-house'
     | '/faqs'
+    | '/menus'
+    | '/nawab-express'
     | '/nawab-gardens'
     | '/privacy'
     | '/reserve'
@@ -173,7 +206,10 @@ export interface FileRouteTypes {
     | '/admin'
     | '/asian-bistro'
     | '/contact'
+    | '/curry-house'
     | '/faqs'
+    | '/menus'
+    | '/nawab-express'
     | '/nawab-gardens'
     | '/privacy'
     | '/reserve'
@@ -189,7 +225,10 @@ export interface RootRouteChildren {
   AdminRoute: typeof AdminRoute
   AsianBistroRoute: typeof AsianBistroRoute
   ContactRoute: typeof ContactRoute
+  CurryHouseRoute: typeof CurryHouseRoute
   FaqsRoute: typeof FaqsRoute
+  MenusRoute: typeof MenusRoute
+  NawabExpressRoute: typeof NawabExpressRoute
   NawabGardensRoute: typeof NawabGardensRoute
   PrivacyRoute: typeof PrivacyRoute
   ReserveRoute: typeof ReserveRoute
@@ -236,11 +275,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/curry-house': {
+      id: '/curry-house'
+      path: '/curry-house'
+      fullPath: '/curry-house'
+      preLoaderRoute: typeof CurryHouseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/faqs': {
       id: '/faqs'
       path: '/faqs'
       fullPath: '/faqs'
       preLoaderRoute: typeof FaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/menus': {
+      id: '/menus'
+      path: '/menus'
+      fullPath: '/menus'
+      preLoaderRoute: typeof MenusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nawab-express': {
+      id: '/nawab-express'
+      path: '/nawab-express'
+      fullPath: '/nawab-express'
+      preLoaderRoute: typeof NawabExpressRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/nawab-gardens': {
@@ -301,7 +361,10 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRoute: AdminRoute,
   AsianBistroRoute: AsianBistroRoute,
   ContactRoute: ContactRoute,
+  CurryHouseRoute: CurryHouseRoute,
   FaqsRoute: FaqsRoute,
+  MenusRoute: MenusRoute,
+  NawabExpressRoute: NawabExpressRoute,
   NawabGardensRoute: NawabGardensRoute,
   PrivacyRoute: PrivacyRoute,
   ReserveRoute: ReserveRoute,

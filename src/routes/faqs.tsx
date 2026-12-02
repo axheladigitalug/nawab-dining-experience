@@ -4,7 +4,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { ReserveBand } from "@/components/site/blocks";
 import { Reveal } from "@/components/site/motion";
 import { IMG } from "@/lib/images";
-import { BISTRO, GARDENS } from "@/lib/site";
+import { BISTRO, CURRY_HOUSE, GARDENS_BRANCHES } from "@/lib/site";
 
 export const Route = createFileRoute("/faqs")({
   head: () => ({
@@ -20,8 +20,8 @@ export const Route = createFileRoute("/faqs")({
 
 const faqs: { q: string; a: React.ReactNode }[] = [
   { q: "Where is Nawab Asian Bistro located?", a: <>On the 2nd Floor of Acacia Mall, Kololo, Kampala. Secure parking is available at the mall.</> },
-  { q: "Where is Nawab Gardens located?", a: <>At 27 Bandali Rise, Bugolobi, Kampala.</> },
-  { q: "What cuisines do the restaurants serve?", a: <>Nawab Asian Bistro serves Pan-Asian cuisine. Nawab Gardens serves Indian cuisine. Full menus will be published on the website soon — please ask our team for the current selection.</> },
+  { q: "Where is Nawab Gardens located?", a: <>Nawab Gardens has three branches in Kampala: Bugolobi Gardens (Plot 23–25, Bugolobi), West Mall (Kyanja), and Penta Mall (Munyonyo).</> },
+  { q: "What cuisines do the restaurants serve?", a: <>Nawab Asian Bistro serves Pan-Asian cuisine, while Nawab Gardens, Curry House, and Nawab Express focus on authentic Indian and Asian favourites. You can browse all our <Link to="/menus" className="text-primary underline">menus online</Link>.</> },
   { q: "Can I make a reservation?", a: <>Yes. Send a <Link to="/reserve" className="text-primary underline">reservation request</Link> and our team will contact you to confirm. For the Bistro you can also call <a href={`tel:${BISTRO.tel}`} className="text-primary underline">{BISTRO.phone}</a>.</> },
   { q: "Does Nawab Asian Bistro offer takeaway?", a: <>Yes, the Bistro offers both dine-in and takeaway.</> },
   { q: "Are vegetarian options available?", a: <>Yes, vegetarian options are available.</> },
@@ -31,7 +31,21 @@ const faqs: { q: string; a: React.ReactNode }[] = [
   { q: "Are spaces available for corporate meetings?", a: <>Both venues list a conference / party room. Please contact us to check availability and arrangements for your meeting.</> },
   { q: "Can I book a private event?", a: <>Yes, please send an <Link to="/services" hash="enquire" className="text-primary underline">event enquiry</Link> and our team will get back to you with options.</> },
   { q: "What are your opening hours?", a: <>Please contact the restaurant for current opening hours.</> },
-  { q: "How do I contact the restaurants?", a: <>Call Nawab Asian Bistro on <a href={`tel:${BISTRO.tel}`} className="text-primary underline">{BISTRO.phone}</a>. Call Nawab Gardens on <a href={`tel:${GARDENS.tel}`} className="text-primary underline">{GARDENS.phone}</a> or <a href={`tel:${GARDENS.tel2}`} className="text-primary underline">{GARDENS.phone2}</a>.</> },
+  {
+    q: "How do I contact the restaurants?",
+    a: (
+      <>
+        Call Nawab Asian Bistro on <a href={`tel:${BISTRO.tel}`} className="text-primary underline">{BISTRO.phone}</a>.{" "}
+        {GARDENS_BRANCHES.map((b, i) => (
+          <span key={b.id}>
+            {i === 0 ? "For Nawab Gardens: " : ", "}
+            {b.short} (<a href={`tel:${b.mtnTel}`} className="text-primary underline">{b.mtn}</a> / <a href={`tel:${b.airtelTel}`} className="text-primary underline">{b.airtel}</a>)
+          </span>
+        ))}
+        . For Curry House (Acacia Mall Food Court): <a href={`tel:${CURRY_HOUSE.mtnTel}`} className="text-primary underline">{CURRY_HOUSE.mtn}</a> / <a href={`tel:${CURRY_HOUSE.airtelTel}`} className="text-primary underline">{CURRY_HOUSE.airtel}</a>.
+      </>
+    ),
+  },
 ];
 
 function Faqs() {

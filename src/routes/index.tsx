@@ -26,6 +26,17 @@ function Hero() {
   return (
     <section className="relative flex min-h-[100svh] items-center overflow-hidden bg-ink text-on-ink">
       <img src={IMG.bar} alt="The bar and rooftop terrace at Nawab Asian Bistro" className="animate-slow-zoom absolute inset-0 h-full w-full object-cover" />
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        poster={IMG.bar}
+        aria-hidden="true"
+        className="absolute inset-0 h-full w-full object-cover"
+      >
+        <source src="/hero-video.mp4" type="video/mp4" />
+      </video>
       <div className="bg-hero-overlay absolute inset-0" />
       <div className="container-x relative pt-24">
         <motion.p
@@ -95,7 +106,7 @@ function Intro() {
         <div className="relative lg:col-span-7">
           <ImageReveal src={BISTRO_IMG.counter} alt="The Nawab counters at Acacia Mall" className="ml-auto aspect-[4/5] w-4/5" />
           <div className="absolute -bottom-10 left-0 w-1/2 border-8 border-paper shadow-elegant">
-            <ImageReveal src={IMG.curry} alt="Curries and sides at Nawab Gardens" className="aspect-square" parallax={false} />
+            <ImageReveal src={IMG.heroFood} alt="Plated fillet, fries, fresh vegetables and sauce at Nawab" className="aspect-square" parallax={false} />
           </div>
           <span className="display absolute -top-6 left-6 text-7xl italic text-primary/25">N</span>
         </div>
@@ -154,9 +165,9 @@ function Venues() {
         image={IMG.rooftop} alt="The rooftop terrace at Nawab Asian Bistro, looking over Kampala" cta="Explore Asian Bistro"
       />
       <VenuePanel
-        to="/nawab-gardens" eyebrow="Destination 02" name={GARDENS.name} location="27 Bandali Rise, Bugolobi" cuisine="Indian" flip
-        text="Escape into a beautiful garden dining experience where authentic Indian cuisine meets a peaceful, leafy atmosphere. The perfect destination for long lunches, intimate gatherings and memorable celebrations."
-        highlights={["Restaurant", "Bar", "Gardens", "Conference / Party Room"]}
+        to="/nawab-gardens" eyebrow="Destination 02" name={GARDENS.name} location="Bugolobi · Kyanja · Munyonyo" cuisine="Indian" flip
+        text="Escape into a beautiful garden dining experience where authentic Indian cuisine meets a peaceful, leafy atmosphere. Now welcoming guests across Bugolobi, Kyanja, and Munyonyo."
+        highlights={["Bugolobi", "Kyanja", "Munyonyo", "Restaurant & Bar", "Gardens"]}
         image={IMG.garden} alt="Outdoor tables on the lawn at Nawab Gardens" cta="Explore Nawab Gardens"
       />
     </section>
@@ -164,12 +175,12 @@ function Venues() {
 }
 
 const tastes = [
-  { t: "Pan-Asian Cuisine", d: "A wide-ranging journey across Asian kitchens.", img: IMG.heroFood, span: "md:col-span-2 md:row-span-2" },
-  { t: "Indian Cuisine", d: "Authentic spicing and generous, comforting plates.", img: IMG.indian, span: "md:col-span-2" },
-  { t: "Curries", d: "Slow-built sauces, rich with aroma.", img: IMG.curry, span: "md:row-span-2" },
-  { t: "Tandoor plates", d: "Grilled favourites from the clay oven.", img: IMG.tikka, span: "", pos: "object-[50%_20%]" },
-  { t: "Naan & Favourites", d: "Warm breads and much-loved accompaniments.", img: IMG.naan, span: "" },
-  { t: "Vegetarian Options", d: "Plenty of choice, full of flavour.", img: IMG.veg, span: "md:col-span-2" },
+  { t: "Pan-Asian & Grill", d: "Signature platters, grilled steaks and vibrant flavours.", img: IMG.steakFries, span: "md:col-span-2 md:row-span-2" },
+  { t: "Glazed Starters", d: "Crispy chicken lollipops and crowd-pleasing small plates.", img: IMG.curry, span: "md:col-span-2" },
+  { t: "Plated Mains", d: "Golden fillets, rich sauces and fresh accompaniments.", img: IMG.heroFood, span: "md:row-span-2" },
+  { t: "Tandoor & Skewers", d: "Spiced grilled skewers straight from the kitchen.", img: IMG.tikka, span: "", pos: "object-center" },
+  { t: "Crafted Drinks", d: "Refreshing mocktails, cocktails and iced coffees.", img: IMG.drink, span: "" },
+  { t: "Fresh Sides & Greens", d: "Crisp steamed vegetables and house sauces.", img: IMG.veg, span: "md:col-span-2" },
 ];
 
 function Taste() {
@@ -182,7 +193,7 @@ function Taste() {
             <h2 className="display mt-6 text-5xl md:text-7xl">Crafted for Every Craving.</h2>
           </Reveal>
           <Reveal delay={0.1}>
-            <p className="max-w-sm text-muted-foreground">Our full menus are being prepared for the website. Ask our team for today's selection when you visit.</p>
+            <p className="max-w-sm text-muted-foreground">Explore our food, bar, drinks, and Nawab Express delivery menus across all branches.</p>
           </Reveal>
         </div>
         <div className="mt-16 grid auto-rows-[220px] gap-4 md:grid-cols-5 md:auto-rows-[240px]">
@@ -198,7 +209,7 @@ function Taste() {
           ))}
         </div>
         <div className="mt-12 text-center">
-          <Button asChild variant="ghostDark" size="xl"><Link to="/faqs">Discover our menus <ArrowRight className="transition-transform group-hover:translate-x-1" /></Link></Button>
+          <Button asChild variant="ghostDark" size="xl"><Link to="/menus">Discover our menus <ArrowRight className="transition-transform group-hover:translate-x-1" /></Link></Button>
         </div>
       </div>
     </section>
